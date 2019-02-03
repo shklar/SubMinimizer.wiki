@@ -1,1 +1,1 @@
-Architecture
+[Architecture](https://github.com/shklar/SubMinimizer/wiki/Architecture)
